@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.icons{
+    display: flex;
+    justify-content: left;
+    align-items: flex-start;
+    flex-direction: column;
+    border-right: 1px solid rgba(218, 217, 217, 0.836);
+    width:80px;
+   
+}
+button{
+    background-color: transparent; 
+    font-size: 20px;
+    width: 79px;
+    height: 70px;
+    border: none;
+}
+i{
+    padding: 15px;
+}
+.config{
+    margin-top: 390px;
+    padding-left: 1px;
+}
+i:hover{
+   cursor: pointer;
+   background-color:rgba(218, 217, 217, 0.404);
+   border-radius: 15px ;
+}
+header{
+    display: flex;    
+}
+input{
+    margin-top: 50px;
+    padding-right: 100px;
+}
+
